@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  margin:0;
+  padding:0;
+  background:#0f172a;
+  color:white;
+  font-family: Inter, sans-serif;
+}
+
+.input{
+  @apply w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 outline-none;
+}
+
+.btn{
+  @apply px-5 py-3 rounded-xl font-semibold;
+}
+
+.btn-primary{
+  @apply bg-indigo-600 hover:bg-indigo-700;
+}
+
+.card{
+  @apply bg-slate-900 p-6 rounded-2xl;
+}
